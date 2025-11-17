@@ -1,0 +1,19 @@
+---
+id: dpa
+title: Data Processing Agreement
+version: "0.1.0"
+sections:
+  - title: Definitions
+    content: |
+      - **Controller** – zákazník
+      - **Processor** – BlackCat
+  - title: Security Measures
+    content: |
+      - Encryption: viz `blackcat-crypto` roadmap Stage 8.
+      - Access Controls: `blackcat-auth` RBAC.
+  - title: Subprocessors
+    content: |
+      Evidence maintained v `blackcat-compliance` audit feed + `blackcat-governance`.
+  - title: Incident Response
+    content: |
+      - Incident response runbook: `blackcat-sre` + `blackcat-support`.
